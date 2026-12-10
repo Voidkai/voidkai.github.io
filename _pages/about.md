@@ -2,15 +2,14 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://www.cs.sjtu.edu.cn/'>School of Computer Science, Shanghai Jiao Tong University</a>. Dongchuan Road 800. wangkaixuan@sjtu.edu.cn. Long as the journey is, we will reach our destination if we stay the course.
+subtitle: <a href='https://www.cs.sjtu.edu.cn/'>School of Computer Science, Shanghai Jiao Tong University</a>. Dongchuan Road 800.
 
 profile:
   align: right
   image: profile.png
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>433</p>
-    <p>Grand Neo Bay 930, A</p>
+    <p>433,Building A, Grand Neo Bay 930</p>
     <p>Minghang, Shanghai, China</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
@@ -27,8 +26,36 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-<!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+<!-- Keep the portrait compact on this page, including on phones. -->
+<style>
+  .post .profile {
+    width: 240px;
+    max-width: 100%;
+  }
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+  .post .profile img {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    margin: 0 auto;
+  }
 
+  @media (max-width: 575.98px) {
+    .post .profile {
+      float: none !important;
+      margin: 0 auto 1rem;
+    }
+  }
+</style>
+
+Hi! I'm a computer science PhD students working on cryptography at Shanghai Jiao Tong University where I'm advised by Lei Wang. My current research interests include:
+- Applications of Zero-knowledge proof on Blockchain.
+- Zero-knowledge proof systems.
+- Hardware acceleration for cryptography.
+Write 
+
+My email: wangkaixuan@sjtu.edu.cn 
+<!-- 
 Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
+
+"Long as the journey is, we will reach our destination if we stay the course."
