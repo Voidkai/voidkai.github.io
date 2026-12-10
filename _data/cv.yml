@@ -1,189 +1,183 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  name: Kaixuan Wang
+  label: Ph.D. Student in Computer Science and Technology
+  email: wangkaixuan@sjtu.edu.cn
+  location: Shanghai, China
+  website: https://github.com/Voidkai
+  summary: >-
+    Ph.D. student at Shanghai Jiao Tong University working on chip architecture,
+    verifiable computation, zero-knowledge proofs, and blockchain applications.
+    Research focuses on hardware acceleration and algorithm optimization for
+    zero-knowledge proof systems, including MSM, NTT, and Sumcheck.
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: Voidkai
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: Shanghai Jiao Tong University
+        area: Computer Science and Technology
+        studyType: Ph.D. (in progress)
+        start_date: "2021-09"
+        end_date: present
         highlights:
-          - Description 1.
-          - Description 2.
+          - School of Electronic Information and Electrical Engineering.
+          - Research in chip architecture, verifiable computation, zero-knowledge proofs, and blockchain applications.
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: University of Electronic Science and Technology of China
+        area: Software Engineering
+        studyType: Bachelor's degree
+        start_date: "2017-09"
+        end_date: "2021-07"
         highlights:
-          - Description 1.
-          - Description 2.
+          - School of Information and Software Engineering.
+          - Ranked in the top 3% of the program.
+          - Recognized as an Outstanding Graduate.
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: Taize Semiconduct
+        position: Hardware Architecture Intern
+        start_date: "2023-07"
+        end_date: present
         highlights:
-          - Relativity
-          - Description 2.
+          - Lead the architecture design of a chip for zero-knowledge proof acceleration.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: Morph
+        position: Zero-Knowledge Proof Research Intern
+        start_date: "2023-02"
+        end_date: "2023-07"
         highlights:
-          - Description 1.
-          - Description 2.
+          - Led the design and implementation of an on-chain verifiable credential service using EAS and VC/DID.
+          - Contributed to optimization and deployment based on SP1 zkVM.
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - company: Davionlabs
+        position: Cryptographic Algorithm Research Intern
+        start_date: "2021-11"
+        end_date: "2023-02"
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - Researched threshold signature algorithms and optimized their implementation.
+          - Investigated blockchain sequencer decentralization and implemented consensus algorithms.
+          - Researched zk-rollup architectures and zero-knowledge proof techniques, including zkSync and Starknet implementations.
+          - Wrote technical documentation and delivered internal presentations on engineering and theoretical topics.
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - company: Bianjie (上海边界智能科技有限公司)
+        position: Blockchain Development Intern
+        start_date: "2021-03"
+        end_date: "2021-08"
+        highlights:
+          - Evaluated mainstream secure multi-party computation frameworks and optimized their use in application projects.
+          - Helped design a secure multi-party computation service model for a blockchain platform supporting cross-chain interoperability.
+          - "Filed a patent application for a blockchain-based secure multi-party computation method (application number: CN202110413228.3)."
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+      - company: SAP China (思爱普中国有限公司)
+        position: Software Development Intern
+        start_date: "2020-03"
+        end_date: "2020-11"
+        highlights:
+          - Built a role-based access control (RBAC) authentication and authorization framework using Spring Security.
+          - Explored Redis caching and other approaches to optimize large-scale I/O workloads.
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+      - name: Hardware Acceleration for Zero-Knowledge Proof Protocols
+        start_date: "2023-09"
+        end_date: present
+        summary: Hardware-software co-design for zero-knowledge proof acceleration.
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+          - Designed and optimized hardware acceleration for MSM, NTT, Sumcheck, and Merkle tree operations.
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Algorithm Optimization for Zero-Knowledge Proof Protocols
+        start_date: "2024-09"
+        end_date: present
+        summary: Algorithm design, optimization, and implementation.
+        highlights:
+          - Designed and implemented Sumcheck protocols over small fields and explored their application to verifiable fully homomorphic encryption.
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Searchable Encryption for Encrypted Traffic Inspection
+        start_date: "2019-10"
+        end_date: "2020-02"
+        summary: Algorithm and protocol design for encrypted traffic inspection.
+        highlights:
+          - Developed a model and inspection protocol to detect malicious content in encrypted traffic and potentially malicious behavior by communicating parties.
+          - Implemented the protocols in Python and optimized the inspection process.
+
+    Publications:
+      - title: "NTTMax: A Scalable and Parallel NTT Accelerator with Precomputation and Optimized Memory Access Scheme"
+        publisher: ICCAD 2026
+        summary: First author. Accepted.
+
+      - title: An Efficient MSM Hardware Accelerator Using Hardware-friendly Pippenger Algorithm and Extended Jacobian Point Adder
+        publisher: TCAD
+        summary: First author. Under review.
+
+      - title: "PipeSC: A Resource-efficient and Pipelined Hardware Accelerator for Sumcheck Protocol"
+        publisher: TVLSI
+        summary: First author. Under review.
+
+      - title: Packed Sumcheck over Fields of Small Characteristic with Application to Verifiable FHE
+        publisher: ASIACRYPT 2026
+        summary: Second author.
+
+      - title: "A402: Binding Cryptocurrency Payments to Service Execution for Agentic Commerce"
+
+    Skills:
+      - name: Cryptography
+        keywords:
+          - Zero-knowledge proofs and zkSNARK implementations
+          - Elliptic curve cryptography
+          - Computational abstract algebra
+          - Familiarity with secure multi-party computation protocols and frameworks
+
+      - name: Hardware Architecture and High-Performance Computing
+        keywords:
+          - ZKP accelerator architecture
+          - FPGA/GPU parallel optimization for MSM, NTT, and Sumcheck
+          - Computer architecture, memory hierarchies, and dataflow design
+          - Mapping algorithms to hardware modules
+          - VCS, Smplify, Vivado, and Synopsys DC
+
+      - name: Blockchain
+        keywords:
+          - Bitcoin and Ethereum fundamentals
+          - Layer 2 architectures and implementations, including Scroll, zkSync, Morph, and Mantle
+          - Familiarity with Geth-based Ethereum development
+          - Solidity smart contract development
+
+      - name: Programming Languages
+        keywords:
+          - Rust
+          - Go
+          - Python
+
+    Open Source Projects:
+      - name: Plonky3
+        summary: Contributed modular inversion optimizations that were adopted by the project.
+
+    Honors and Awards:
+      - title: National Scholarship
+        summary: Received for three consecutive years during undergraduate study.
+
+      - title: First-Class Outstanding Student Scholarship
+        awarder: University of Electronic Science and Technology of China
+        summary: Received for three consecutive years during undergraduate study.
+
+      - title: National Third Prize, China Collegiate Computing Contest
+
+      - title: Shanghai Jiao Tong University - China Optics Valley Scholarship
+        summary: Awarded during graduate study through the student innovation and entrepreneurship program.
+
+      - title: Outstanding Participant, XbotPark Training Camp
+        summary: Recognized at the XbotPark consumer technology innovation training camp.
+
+    Leadership and Service:
+      - label: Peer Mentor
+        details: Served as a peer mentor for students.
+
+      - label: Director, Activities Center
+        details: Served in the school's Student Development Guidance Center.
+
+      - label: Head, Academic Development Department
+        details: Served in the student union.
+
+      - label: Discipline Inspection Committee Member
+        details: Served in a doctoral student Party branch.
